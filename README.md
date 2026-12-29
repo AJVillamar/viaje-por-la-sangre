@@ -4,7 +4,7 @@
 
 Idea y dirección: **Ing. Angelo Villamar** · Desarrollado con Claude
 
-![La nave llegando a una bifurcación del arco aórtico](docs/bifurcacion.jpg)
+![Viaje por la sangre](docs/portada.jpg)
 
 ## Qué tiene
 
@@ -16,6 +16,8 @@ Idea y dirección: **Ing. Angelo Villamar** · Desarrollado con Claude
 - **Sonido generado en vivo** (latido, ambiente, efectos), sin archivos de audio.
 
 ## Capturas
+
+![La nave llegando a una bifurcación del arco aórtico](docs/bifurcacion.jpg)
 
 | Misión | Mapa del cuerpo |
 |---|---|
